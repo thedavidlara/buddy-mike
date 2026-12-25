@@ -40,9 +40,9 @@ Then open http://127.0.0.1:8000/docs to try every request in your browser.
 | `DELETE /items/{id}` | Discard an item |
 
 ## Roadmap
-**Households and users**: Each household has users, and each user has their own inventory. The same item can exist in more than one inventory (e.g. Mike has one brand of milk while his lactose intolerant partner has a lactose-free brand of milk) and household members can view the inventories of other household members.
-**Look up by name**: Turn a spoken name like "milk" into the right item, and inquire whose inventory if multiple instances exist.
-**Voice input**: Speak to add, use and discard items.
-**Custom PCB**: A small fridge-magnet device that takes voice input.
-**Mobile app**: For browsing the inventory when grocery shopping.
-**Brand specificity**: For whenever someone forgets a specific brand they or a household member prefer.
+- **Households and users**: Each household has users, and each user has their own inventory. The same item can exist in more than one inventory (e.g. Mike has one brand of milk while his lactose intolerant partner has a lactose-free brand of milk) and household members can view the inventories of other household members.
+- **Look up by name**: Turn a spoken name like "milk" into the right item, and inquire whose inventory if multiple instances exist.
+- **Voice input**: Speak to add, use and discard items.
+- **Custom PCB**: A small fridge-magnet device that takes voice input.
+- **Mobile app**: For browsing the inventory when grocery shopping.
+- **Brand specificity**: For whenever someone forgets a specific brand they or a household member prefer.
